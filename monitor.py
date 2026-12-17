@@ -693,6 +693,7 @@ def render_page(meta, summary, results, comparison):
              a("https://developer.amazon.com/amazonbot", "Amazon")]),
     ]))
     out.append(p("Wie es bei deiner eigenen Website aussieht, prüfst du mit dem %s." % a("https://www.seo-head.de/ki-bot-checker/", "KI-Bot-Checker")))
+    out.append(p("Wie du einzelne KI-Bots in deiner robots.txt sperrst oder zulässt, zeigt die Anleitung %s." % a("https://www.seo-head.de/technisches-seo/ki-crawler-robots-txt/", "KI-Crawler in der robots.txt steuern")))
     out.append(p("Mehr zum Thema findest du in den Kategorien %s und %s." % (
         a("https://www.seo-head.de/category/ki/", "KI und Websites"),
         a("https://www.seo-head.de/category/technisches-seo/", "technisches SEO"))))
